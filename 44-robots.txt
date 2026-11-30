@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://abdulrahman-islam-law.pages.dev/sitemap.xml
